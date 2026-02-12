@@ -59,7 +59,7 @@ catch {
 # 5. Push changes to the remote repository.
 try {
     Write-Host "====== 4/4: Pushing to remote repository with 'git push'... ======" -ForegroundColor Cyan
-    git push --set-upstream origin master
+    git push --set-upstream origin main
     Write-Host "====== 'git push' completed successfully. ======" -ForegroundColor Green
 }
 catch {
