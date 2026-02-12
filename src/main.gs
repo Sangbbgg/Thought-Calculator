@@ -12,6 +12,7 @@ const LOCK_TIMEOUT_SECONDS = 30; // 30초
  * 이 함수는 수동 또는 시간 기반 트리거로 실행될 수 있습니다.
  */
 function triggerRevisionWorkflow() {
+  // Test comment: Confirming git push functionality.
   const lock = LockService.getScriptLock();
   const lockAcquired = lock.tryLock(LOCK_TIMEOUT_SECONDS * 1000);
 
